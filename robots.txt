@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cielorcar.com/sitemap.xml
+Sitemap: https://cielocar.com/sitemap.xml
