@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시엘로 렌트카 | 수입차 · 슈퍼카 렌트</title>
+<meta name="description" content="시엘로 렌트카 · 수입차 · 슈퍼카 단기 / 월 렌트, 사고대차, 웨딩카, 의전 차량">
+<link rel="canonical" href="https://cielorcar.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시엘로 렌트카">
+<meta property="og:title" content="시엘로 렌트카 | 수입차 · 슈퍼카 렌트">
+<meta property="og:description" content="단기렌트 · 월렌트 · 사고대차 · 웨딩카 · 의전. 원하시는 차종과 일정만 말씀해 주세요.">
+<meta property="og:url" content="https://cielorcar.com/">
+<meta property="og:image" content="https://cielorcar.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#02ACF4">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,100..125,600..800;1,100..125,500..800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 밝고 스포티한 프리미엄 렌트
+   IDEA: 로고의 기울어진 파란 레터링을 페이지 전체 리듬으로
+   PICTURE: 첫 화면 큰 로고 + 대표 차량 자리
+   COLOUR and TYPE: 흰색 / 로고 파랑 #0172C3 / 연하늘 #F1F8FE, Saira 와이드 이탤릭(로고 글자와 비슷한 꼴) + Noto Sans KR
+   LAYOUT: 모바일 원스크롤, 하단 고정 상담 바 */
+:root{color-scheme:light;--blue:#0172C3;--ink:#0A1F3C;--sub:#42566B;--pale:#F1F8FE;--pale2:#E6F4FD;--sky:#02ACF4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 'Noto Sans KR',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+p,h1,h2,h3,li{text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto}
+.narrow{max-width:860px;margin:0 auto}
+.disp{font-family:'Saira',sans-serif;font-style:normal;font-stretch:125%;font-weight:600;letter-spacing:.01em;line-height:1.08;margin:0;color:#0496DC}
+.disp .dk{color:var(--ink)}
+.steps .disp{background:none;color:#fff}
+.eyebrow{font-family:'Saira',sans-serif;font-style:normal;font-stretch:125%;font-weight:700;font-size:13px;letter-spacing:2px;color:var(--blue);margin:0 0 6px}
+h2.disp{font-size:clamp(26px,6.4vw,42px);margin-bottom:12px}
+.band{padding:64px 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.fill{background:var(--blue);color:#fff}
+.btn.line{border:1.5px solid var(--blue);color:var(--blue)}
+.btn:focus-visible,button:focus-visible{outline:3px solid #7CC8F5;outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);border-bottom:1px solid #E2EEF8;backdrop-filter:blur(8px)}
+header .wrap{height:62px;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+header nav{display:flex;gap:18px;align-items:center;font:expanded 700 13px 'Saira',sans-serif;letter-spacing:1px}
+header nav a{padding:12px 0;position:relative}
+header nav a:not(.cta):hover{color:var(--blue)}
+header nav a.on:not(.cta){color:var(--blue)}
+header nav a.on:not(.cta)::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--blue);border-radius:2px}
+.menu-btn{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.menu-btn[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:700px){.menu-btn{display:flex}
+header nav{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid #E2EEF8;padding:6px 20px 16px;box-shadow:0 12px 24px rgba(10,31,60,.08)}
+header nav.open{display:flex}
+header nav a{padding:14px 4px;border-bottom:1px solid #EEF4F9;font-size:15px}
+header nav a.on:not(.cta)::after{display:none}
+header nav a.cta{margin-top:12px;text-align:center;padding:14px;border-bottom:0}}
+header nav a.cta{padding:9px 16px;border-radius:999px;background:var(--blue);color:#fff}
+.hero{text-align:center;padding:40px 20px 0}
+.hero h1{font-size:clamp(30px,8.2vw,60px);margin-bottom:18px}
+
+.hero p{max-width:340px;margin:0 auto 28px;color:var(--sub);font-size:15px;line-height:1.75}
+.hero .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.stage{position:relative;max-width:860px;height:clamp(220px,40vw,340px);margin:36px auto 0}
+.stage .floor{position:absolute;left:0;right:0;bottom:0;height:90px;border-radius:50%;background:var(--pale2)}
+.stage .hero-car{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:min(620px,92%);filter:drop-shadow(0 14px 12px rgba(10,40,80,.22))}
+.stage .car{position:absolute;inset:0 0 34px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;color:#7DBDE8;font-size:12px}
+.stage .car span{color:#3F7FAE}
+.slider{position:relative;max-width:1120px;margin:40px auto 0}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:20px;scrollbar-width:none;background:#000}
+.track::-webkit-scrollbar{display:none}
+.slide{all:unset;flex:0 0 100%;scroll-snap-align:center;position:relative;cursor:zoom-in;aspect-ratio:2.1/1;background:#000}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .cap{position:absolute;left:14px;bottom:14px;text-align:left;color:#fff;display:flex;flex-direction:column;gap:2px;background:rgba(5,15,30,.72);padding:8px 14px;border-radius:10px;backdrop-filter:blur(4px)}
+.slide .cap b{font-size:16px}.slide .cap i{font:expanded 600 11px 'Saira',sans-serif;color:#9FD3F5;letter-spacing:.5px}
+.slide:focus-visible{outline:3px solid #7CC8F5;outline-offset:-3px}
+.sl-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:24px;line-height:44px;cursor:pointer}
+.sl-nav:hover{background:var(--blue)}.sl-nav.prev{left:10px}.sl-nav.next{right:10px}
+.slcap{margin:14px 0 0;display:flex;justify-content:center;align-items:baseline;gap:10px;flex-wrap:wrap;min-height:24px}
+.slcap b{font-size:16px;color:var(--ink)}.slcap i{font:expanded 600 11px 'Saira',sans-serif;color:#5E7489;letter-spacing:.5px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:10px;flex-wrap:wrap}
+.dots span{width:6px;height:6px;border-radius:50%;background:#C9DDEB;transition:width .3s}
+.dots span.on{width:20px;border-radius:3px;background:var(--blue)}
+@media(max-width:600px){.slide{aspect-ratio:1.6/1}.slider{margin-top:30px}.sl-nav{width:38px;height:38px;line-height:38px;font-size:20px}}
+#collection{background:var(--pale);text-align:center}
+.lead{color:var(--sub);font-size:14px;margin:0 0 26px}
+.chips{scrollbar-width:none;display:flex;gap:8px;justify-content:safe center;overflow-x:auto;padding-bottom:4px;margin-bottom:28px}
+.chips button{flex:none;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:var(--sub);font:expanded 700 13px 'Saira',sans-serif;letter-spacing:.5px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--blue);color:#fff}
+.cars{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+@media(min-width:900px){.cars{grid-template-columns:repeat(4,minmax(0,1fr))}.card .ph{height:150px}}
+.card{background:#fff;border-radius:18px;padding:14px 12px 16px}
+.card .ph{height:118px;margin-bottom:12px;border-radius:14px;background:radial-gradient(ellipse 70% 22% at 50% 88%,#DCEEFB 0 60%,transparent 62%),#F6FBFE;display:flex;align-items:flex-end;justify-content:center;padding:8px 6px 10px}
+.card .ph.photo{background:#000;padding:0;overflow:hidden;height:auto;aspect-ratio:1.6/1}
+@media(min-width:900px){.card .ph.photo{height:auto}}
+.chips::-webkit-scrollbar{display:none}
+.card .ph.photo img{width:100%;height:100%;object-fit:cover;filter:none}
+.card .ph img{max-height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(10,40,80,.18))}
+.card h3{margin:0 0 3px;font-size:15px}
+.card .en{margin:0;font:expanded 600 11px 'Saira',sans-serif;letter-spacing:.5px;color:#5E7489}
+.card .price{margin:0;font-size:12px;font-weight:700;color:var(--blue)}
+.zoom{all:unset;display:block;width:100%;cursor:zoom-in;border-radius:14px}
+.zoom:focus-visible{outline:3px solid #7CC8F5;outline-offset:2px}
+.zoom:hover .ph img{transform:scale(1.04)}.card .ph img{transition:transform .3s}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(3,8,16,.94);display:flex;align-items:center;justify-content:center;padding:56px 12px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:1200px;width:100%;text-align:center}
+.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:12px;background:#000}
+.lb figcaption{margin-top:14px;color:#fff;display:flex;flex-direction:column;gap:2px}
+.lb figcaption b{font-size:18px}.lb figcaption span{font:expanded 600 12px 'Saira',sans-serif;color:#9FD3F5;letter-spacing:.5px}
+.lb-x,.lb-nav{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:48px;height:48px;border-radius:50%;font-size:24px;line-height:48px;text-align:center;cursor:pointer}
+.lb-x{top:12px;right:12px;font-size:18px}
+.lb-nav{top:50%;transform:translateY(-50%)}.lb-nav.prev{left:12px}.lb-nav.next{right:12px}
+.lb-x:hover,.lb-nav:hover{background:var(--blue)}
+@media(max-width:600px){.lb-nav{top:auto;bottom:16px;transform:none}.lb-nav.prev{left:calc(50% - 60px)}.lb-nav.next{right:calc(50% - 60px)}}
+.more{margin-top:32px;background:#fff;color:var(--blue);font-size:14px}
+.svc{scroll-padding-inline:20px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,80%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -20px 0;padding:0 20px 10px;scrollbar-width:none}
+.svc::-webkit-scrollbar{display:none}
+.svc article{scroll-snap-align:start;background:#fff;border:1px solid #DCEBF7;border-radius:20px;padding:22px 20px;display:flex;flex-direction:column}
+.svc .ico{width:46px;height:46px;border-radius:14px;background:var(--pale);color:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc .tag{align-self:flex-start;font-size:11px;font-weight:700;color:var(--blue);background:var(--pale);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.svc h3{margin:0 0 6px;font-size:19px}
+.svc .desc{margin:0 0 14px;font-size:14px;line-height:1.65;color:var(--sub)}
+.svc ul{list-style:none;margin:auto 0 0;padding:14px 0 0;border-top:1px solid #E8F1F9;display:flex;flex-direction:column;gap:7px}
+.svc li{display:flex;gap:8px;font-size:13px;line-height:1.5}
+.svc li::before{content:"";flex:none;width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.svc .ask{background:var(--blue);border-color:var(--blue);color:#fff;justify-content:center}
+.svc .ask .desc{color:#E4F3FD}
+.svc .ask .btn{align-self:flex-start;margin-top:6px;background:#fff;color:var(--blue);min-height:44px;font-size:14px}
+.svc-wrap{position:relative}
+.svc-btns{display:flex;gap:8px}
+.svc-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 3px;box-shadow:0 6px 14px rgba(1,114,195,.4)}
+.svc-nav.prev{left:-19px}.svc-nav.next{right:-19px}
+.svc-nav:hover{background:#015A9A}
+.svc-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.svc-head .disp{margin-bottom:0}
+#svn:not([disabled]){animation:nudge 1.6s ease-in-out 3}
+@keyframes nudge{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-50%) translateX(4px)}}
+@media(prefers-reduced-motion:reduce){#svn{animation:none!important}}
+@media(min-width:900px){.svc-nav{display:none}}
+.svc-nav[disabled]{opacity:0;pointer-events:none}
+
+.more-cars{display:block;margin:22px auto 0;min-height:48px;padding:0 26px;border-radius:999px;border:1.5px solid var(--blue);background:#fff;color:var(--blue);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.more-cars:hover{background:var(--blue);color:#fff}
+.swipe{margin:12px 0 0;text-align:center;font-size:12px;color:#5E7489}
+@media(min-width:900px){.svc{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:24px 0 0;padding:0}.swipe{display:none}}
+.steps{background:var(--blue);color:#fff}
+.steps .eyebrow{color:#CDEBFC}
+.steps .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
+.steps .grid div{border-radius:16px;background:rgba(255,255,255,.12);padding:18px}
+.steps b{display:block;font:expanded 700 28px 'Saira',sans-serif;margin-bottom:8px}
+.steps h3{margin:0 0 4px;font-size:15px}.steps p{margin:0;font-size:13px;line-height:1.6;color:#E4F3FD}
+#contact .narrow{max-width:560px;text-align:center}
+.contact{display:flex;flex-direction:column;gap:10px}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-radius:18px;background:var(--pale)}
+.contact a.main{background:var(--blue);color:#fff}
+.contact a span:first-child{font-weight:700}
+.contact a span:last-child{font-size:14px;white-space:nowrap}
+.hours{margin:16px 0 0;font-size:12px;color:#5E7489}
+footer{padding:44px 20px 112px;background:var(--ink);color:#9AA6B2;text-align:center}
+.f-top{display:flex;align-items:center;justify-content:center;gap:22px;margin-bottom:26px}
+.f-top img{height:34px;width:auto;flex:none}
+.f-bar{width:1px;height:58px;background:#2C4463;flex:none}
+.f-info{text-align:left;display:flex;flex-direction:column;gap:3px}
+.f-info p{margin:0}
+.f-ceo{font-size:13px;color:#C9D2DB}
+.f-tel{font:expanded 600 17px 'Saira',sans-serif;color:#fff;letter-spacing:.04em}
+.f-mail{font-size:14px;color:#C9D2DB}
+.f-biz{margin:0 0 6px;font-size:13px;color:#8EA3B8}
+.f-copy{margin:0;font-size:13px;color:#8EA3B8}
+.dock{position:sticky;bottom:18px;z-index:20;padding:0 14px;pointer-events:none}
+.dock .in{pointer-events:auto;max-width:520px;margin:0 auto;display:flex;gap:8px;padding:8px;background:#fff;border-radius:999px;box-shadow:0 12px 32px rgba(10,31,60,.22),0 2px 6px rgba(10,31,60,.08)}
+.dock a{flex:1;min-height:54px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;font-size:16px;font-weight:700;background:#FEE500;color:#191600}
+.dock a.main{background:#111;color:#fff}
+footer{padding-bottom:130px!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#top" aria-label="시엘로 렌트카 처음으로"><img src="logo/cielo3-word.png" alt="CIELO 시엘로 렌트카" style="height:18px;width:auto"></a>
+<nav id="nav"><a href="#top">HOME</a><a href="#collection">CARS</a><a href="#service">SERVICE</a><a href="#process">PROCESS</a><a class="cta" href="#contact">CONTACT</a></nav>
+<button type="button" class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="hero" id="top">
+<img src="logo/cielo3-full.png" alt="CIELO RENTCAR 시엘로 렌트카 로고" style="width:min(140px,38%);margin:0 auto 30px">
+<h1 class="disp"><span class="dk">LUXURY,</span><br>IN DAYLIGHT.</h1>
+<p>수입차 · 슈퍼카 단기 / 월 렌트<br>원하는 날, 원하는 차를 가볍게.</p>
+<div class="btns"><a class="btn fill" href="#contact">지금 상담하기</a><a class="btn line" href="#collection">차량 보기</a></div>
+<div class="slider" aria-roledescription="carousel" aria-label="보유 차량 사진">
+<div class="track" id="track"></div>
+<button type="button" class="sl-nav prev" id="slp" aria-label="이전 사진">‹</button>
+<button type="button" class="sl-nav next" id="sln" aria-label="다음 사진">›</button>
+</div>
+<p class="slcap" id="slcap" aria-live="polite"><b></b><i></i></p>
+<div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<section class="band" id="collection"><div class="wrap">
+<p class="eyebrow">COLLECTION</p>
+<h2 class="disp">THE LINE-UP</h2>
+<p class="lead">세단부터 슈퍼카까지, 그날에 맞는 한 대</p>
+<div class="chips" id="chips"></div>
+<div class="cars" id="cars"></div>
+<button type="button" class="more-cars" id="moreCars" hidden></button>
+<a class="btn more" href="#contact">찾는 차가 없다면, 문의해 주세요 →</a>
+</div></section>
+
+<section class="band" id="service"><div class="wrap">
+<div class="svc-head"><div><p class="eyebrow">SERVICE</p>
+<h2 class="disp">FOR EVERY DAY.</h2></div>
+</div>
+<div class="svc-wrap"><button type="button" class="svc-nav prev" id="svp" aria-label="이전 서비스">‹</button><div class="svc" id="svc"><article><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span class="tag">하루부터</span><h3>단기렌트</h3><p class="desc">주말 드라이브, 출장, 기념일처럼 딱 필요한 날만 원하는 차를 타실 수 있어요.</p><ul><li>하루 단위부터 대여</li><li>세단부터 슈퍼카까지 선택</li><li>보험 범위 확인 후 계약</li></ul></article><article><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><span class="tag">한 달 이상</span><h3>월렌트</h3><p class="desc">구매나 리스 부담 없이 수입차를 한 달 단위로 이용해 보세요.</p><ul><li>한 달 단위 장기 이용</li><li>개인 · 법인 이용 상담</li><li>기간 연장 · 차종 변경 상담</li></ul></article><article><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><span class="tag">보험 처리 기간</span><h3>사고대차</h3><p class="desc">사고로 차를 맡긴 동안, 타시던 차에 맞는 등급의 수입차로 이어서 타실 수 있게 도와드려요.</p><ul><li>수입차 등급에 맞춰 매칭</li><li>원하는 브랜드 우선 상담</li><li>처리 방식은 상황별로 안내</li></ul></article><article><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></div><span class="tag">본식 · 촬영</span><h3>웨딩카</h3><p class="desc">본식, 스냅 촬영, 신혼여행 출발까지 특별한 날을 함께할 한 차량을 준비해요.</p><ul><li>롤스로이스 · 벤틀리 등 문의</li><li>본식 · 촬영 일정 맞춤</li><li>운행 방식은 상담 시 안내</li></ul></article><article><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0110.5 4h3A1.5 1.5 0 0115 5.5V7M3.5 12h17"/></svg></div><span class="tag">VIP · 행사</span><h3>의전</h3><p class="desc">귀빈 영접, 기업 행사, 임원 이동처럼 격이 필요한 자리에 맞는 차량을 준비해요.</p><ul><li>VIP 영접 · 행사 차량</li><li>기업 임원 이동</li><li>일정 · 동선 맞춤 상담</li></ul></article><article class="ask"><h3>원하는 일정이<br>따로 있으신가요?</h3><p class="desc">촬영, 행사, 출장처럼 정해진 틀에 맞지 않아도 괜찮아요. 일정과 차종만 말씀해 주시면 맞춰서 안내해 드려요.</p><a class="btn" href="#contact">상담 연결하기 →</a></article></div><button type="button" class="svc-nav next" id="svn" aria-label="다음 서비스">›</button></div>
+<p class="swipe">← 옆으로 넘겨서 더 보기 →</p>
+</div></section>
+
+<section class="band steps" id="process"><div class="narrow">
+<p class="eyebrow">HOW IT WORKS</p>
+<h2 class="disp">SIMPLE, 4 STEPS.</h2>
+<div class="grid" id="steps"></div>
+</div></section>
+
+<section class="band" id="contact"><div class="narrow">
+<p class="eyebrow">CONTACT</p>
+<h2 class="disp">TALK TO US</h2>
+<p class="lead" style="line-height:1.7;margin-bottom:28px">차종과 날짜만 말씀해 주세요.<br>가능한 차량과 요금을 바로 안내해 드려요.</p>
+<div class="contact">
+<a class="main" href="tel:01044547741"><span>전화 상담</span><span>010-4454-7741 →</span></a>
+<a href="https://open.kakao.com/o/sErshtZi" target="_blank" rel="noopener"><span>카카오톡 상담</span><span style="color:var(--blue)">오픈채팅 바로가기 →</span></a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="f-top">
+<img src="logo/cielo3-full-white.png" alt="CIELO RENTCAR 시엘로 렌트카">
+<span class="f-bar" aria-hidden="true"></span>
+<div class="f-info">
+<p class="f-ceo">대표 · 성하림</p>
+<p class="f-tel" style="white-space:nowrap">010-4454-7741</p>
+</div>
+</div>
+<p class="f-biz">시엘로 렌트카 · 사업자등록번호 504-86-19679</p>
+<p class="f-copy">© 2026 CIELO RENTCAR. All rights reserved.</p>
+</div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="차량 사진 크게 보기">
+<button type="button" class="lb-x" id="lbx" aria-label="닫기">✕</button>
+<button type="button" class="lb-nav prev" id="lbp" aria-label="이전 차량">‹</button>
+<figure><img id="lbimg" alt=""><figcaption><b id="lbname"></b><span id="lben"></span></figcaption></figure>
+<button type="button" class="lb-nav next" id="lbn" aria-label="다음 차량">›</button>
+</div>
+<div class="dock"><div class="in"><a href="https://open.kakao.com/o/sErshtZi" target="_blank" rel="noopener">카카오톡 상담</a><a class="main" href="tel:01044547741">전화 상담</a></div></div>
+
+<script>
+{
+const cars=[['SEDAN','벤츠 S580','MERCEDES-BENZ S580 4MATIC','01-s580-studio.jpg'],['SEDAN','마이바흐 S580','MERCEDES-MAYBACH S580','15-maybach-studio.jpg'],['SEDAN','벤츠 E53 AMG','MERCEDES-AMG E53 PERFORMANCE','17-e53-studio.jpg'],['SEDAN','벤틀리 플라잉스퍼 뮬리너','BENTLEY FLYING SPUR MULLINER','18-flyingspur-studio.jpg'],['SEDAN','포르쉐 타이칸 터보 GT','PORSCHE TAYCAN TURBO GT','19-taycan-studio.jpg'],['SUV','벤츠 G63 AMG','MERCEDES-AMG G63','03-g63-studio.jpg'],['SUV','람보르기니 우루스 퍼포만테','LAMBORGHINI URUS PERFORMANTE','04-urus-studio.jpg'],['SUV','BMW X7','BMW X7 xDRIVE40i','02-x7-studio.jpg'],['SUV','페라리 푸로산게','FERRARI PUROSANGUE','12-purosangue-studio.jpg'],['SPORTS','포르쉐 911 카레라 GTS 카브리올레','PORSCHE 911 CARRERA GTS CABRIOLET','05-911-studio.jpg'],['SPORTS','페라리 로마 스파이더','FERRARI ROMA SPIDER','06-roma-studio.jpg'],['SPORTS','람보르기니 테메라리오','LAMBORGHINI TEMERARIO','11-temerario-studio.jpg'],['SPORTS','페라리 296 GTB','FERRARI 296 GTB','13-296gtb-studio.jpg'],['SPORTS','맥라렌 750S 스파이더','McLAREN 750S SPIDER','14-750s-studio.jpg'],['SPORTS','페라리 12칠린드리','FERRARI 12CILINDRI','16-12cilindri-studio.jpg'],['LUXURY','롤스로이스 고스트','ROLLS-ROYCE GHOST','07-ghost-studio.jpg'],['LUXURY','롤스로이스 스펙터','ROLLS-ROYCE SPECTRE','09-spectre-studio.jpg'],['LUXURY','롤스로이스 던','ROLLS-ROYCE DAWN','10-dawn-studio.jpg'],['LUXURY','벤틀리 컨티넨탈 GTC','BENTLEY CONTINENTAL GTC','08-gtc-studio.jpg']];
+const cats=['ALL','SEDAN','SUV','SPORTS','LUXURY'];
+const chips=document.getElementById('chips'),list=document.getElementById('cars');
+let cur='ALL',expanded=false;const LIMIT=6;
+const shown=()=>cars.filter(c=>cur==='ALL'||c[0]===cur);
+function render(){
+  chips.innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');
+  const all=shown();const vis=(cur==='ALL'&&!expanded)?all.slice(0,LIMIT):all;
+  const mb2=document.getElementById('moreCars');if(cur==='ALL'&&all.length>LIMIT){mb2.hidden=false;mb2.textContent=expanded?'접기 ↑':'전체 차량 보기 ↓';}else mb2.hidden=true;
+  list.innerHTML=vis.map((c)=>{const i=cars.indexOf(c);return `<article class="card"><button type="button" class="zoom" data-i="${i}" aria-label="${c[1]} 크게 보기"><div class="ph${c[3].endsWith('.jpg')?' photo':''}"><img src="cars/${c[3].endsWith('.jpg')?c[3]:c[3]+'.webp'}" alt="${c[1]}" loading="lazy"></div></button><h3>${c[1]}</h3><p class="en">${c[2]}</p></article>`}).join('');
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;expanded=false;render();});
+document.getElementById('moreCars').addEventListener('click',()=>{expanded=!expanded;render();if(!expanded)document.getElementById('collection').scrollIntoView();});
+render();
+
+const svc=document.getElementById('svc'),svp=document.getElementById('svp'),svn=document.getElementById('svn');
+const svStep=()=>{const a=svc.querySelector('article');return a?a.getBoundingClientRect().width+12:300;};
+const svUpd=()=>{svp.disabled=svc.scrollLeft<8;svn.disabled=svc.scrollLeft+svc.clientWidth>=svc.scrollWidth-8;};
+svp.addEventListener('click',()=>svc.scrollBy({left:-svStep(),behavior:'smooth'}));
+svn.addEventListener('click',()=>svc.scrollBy({left:svStep(),behavior:'smooth'}));
+svc.addEventListener('scroll',svUpd,{passive:true});addEventListener('resize',svUpd);addEventListener('load',svUpd);svUpd();setTimeout(svUpd,300);
+
+const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');}});
+const secs=['top','collection','service','process','contact'].map(id=>document.getElementById(id));
+const navObs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}});},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(x=>x&&navObs.observe(x));
+
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');let li=0,lastFocus=null;
+function openLb(i){li=i;const c=cars[i];lbimg.src='cars/'+c[3].replace('-studio.jpg','-lg.jpg');lbimg.alt=c[1];document.getElementById('lbname').textContent=c[1];document.getElementById('lben').textContent=c[2];if(lb.hidden){lastFocus=document.activeElement;lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbx').focus();}}
+function closeLb(){lb.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+function step(d){const list=shown();let p=list.indexOf(cars[li]);p=(p+d+list.length)%list.length;openLb(cars.indexOf(list[p]));}
+list.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b)openLb(+b.dataset.i);});
+document.getElementById('lbx').addEventListener('click',closeLb);
+document.getElementById('lbp').addEventListener('click',()=>step(-1));
+document.getElementById('lbn').addEventListener('click',()=>step(1));
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+lb.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)step(dx<0?1:-1);tx=null;});
+
+const track=document.getElementById('track'),dots=document.getElementById('dots');
+track.innerHTML=cars.map((c,i)=>`<button type="button" class="slide" data-i="${i}" aria-label="${c[1]} 크게 보기"><img src="cars/${c[3].replace('-studio.jpg','-lg.jpg')}" alt="${c[1]}"></button>`).join('');
+dots.innerHTML=cars.map(()=>'<span></span>').join('');
+let si=0;const go=i=>{si=(i+cars.length)%cars.length;track.scrollTo({left:si*track.clientWidth});};
+const slcap=document.getElementById('slcap');const mark=()=>{const i=Math.round(track.scrollLeft/track.clientWidth);si=i;[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));const c=cars[i];if(c){slcap.querySelector('b').textContent=c[1];slcap.querySelector('i').textContent=c[2];}};
+track.addEventListener('scroll',()=>{clearTimeout(track._t);track._t=setTimeout(mark,80);},{passive:true});mark();
+document.getElementById('slp').addEventListener('click',()=>{go(si-1);hold();});
+document.getElementById('sln').addEventListener('click',()=>{go(si+1);hold();});
+track.addEventListener('click',e=>{const b=e.target.closest('.slide');if(b)openLb(+b.dataset.i);});
+let paused=false,ht=null;const hold=()=>{paused=true;clearTimeout(ht);ht=setTimeout(()=>paused=false,8000);};
+track.addEventListener('pointerdown',hold);track.addEventListener('mouseenter',()=>paused=true);track.addEventListener('mouseleave',()=>paused=false);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{if(!paused&&lb.hidden&&!document.hidden)go(si+1);},3500);}
+document.getElementById('steps').innerHTML=[['01','문의','차종과 날짜를 알려 주세요'],['02','안내','가능한 차량과 견적을 보내 드려요'],['03','계약','보험 범위와 조건을 확인해요'],['04','인수','원하는 장소에서 차량을 받으세요']].map(s=>`<div><b>${s[0]}</b><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
